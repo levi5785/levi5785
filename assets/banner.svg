@@ -1,32 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Lesley Cherian Business Systems Analyst Banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Lesley Cherian - Business Systems Analyst">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#090D1A"/>
-      <stop offset="55%" stop-color="#131932"/>
-      <stop offset="100%" stop-color="#251133"/>
+    <linearGradient id="icyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2f9f6"/>
+      <stop offset="52%" stop-color="#dfefe9"/>
+      <stop offset="100%" stop-color="#c8e4d8"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#F9A8D4"/>
-      <stop offset="50%" stop-color="#F43F8E"/>
-      <stop offset="100%" stop-color="#EC4899"/>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1b3b34"/>
+      <stop offset="60%" stop-color="#4e8074"/>
+      <stop offset="100%" stop-color="#8bb8a9"/>
     </linearGradient>
-    <radialGradient id="glow" cx="84%" cy="50%" r="36%">
-      <stop offset="0%" stop-color="#F43F8E" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#090D1A" stop-opacity="0"/>
+    <radialGradient id="crystalGlow" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#c8e4d8" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="280" rx="18" fill="url(#glow)"/>
-  <rect x="18" y="18" width="1164" height="244" rx="14" fill="none" stroke="#831843" stroke-width="1.5"/>
-  <rect x="56" y="42" width="320" height="28" rx="14" fill="#FBCFE8" fill-opacity="0.14" stroke="#F472B6" stroke-width="1"/>
-  <text x="74" y="61" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#F9A8D4">BANKING &amp; PAYMENTS SYSTEMS ANALYST</text>
-  <text x="56" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="48" font-weight="800" fill="#F8FAFC">Lesley Cherian</text>
-  <text x="56" y="160" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="600" fill="url(#accent)">SQL Reconciliation | REST &amp; SOAP APIs | BPMN 2.0 | Credit &amp; KYC Analytics</text>
-  <text x="56" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#CBD5E1">7+ years across JPMorgan Chase (USA), Emirates NBD (UAE), and HDFC Bank (India) | MBA Business Analytics</text>
-  <g transform="translate(930, 38)">
-    <path d="M110 175 L25 90 A118 118 0 0 1 195 90 Z" fill="url(#accent)" fill-opacity="0.22" stroke="#F472B6" stroke-width="2"/>
-    <path d="M110 175 L52 62 M110 175 L82 48 M110 175 L110 42 M110 175 L138 48 M110 175 L168 62" stroke="#F9A8D4" stroke-width="1.4" opacity="0.8"/>
-    <circle cx="110" cy="175" r="24" fill="#090D1A" stroke="#F43F8E" stroke-width="2.5"/>
-    <text x="110" y="180" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700" fill="#F9A8D4">BSA</text>
+  <rect width="1200" height="280" rx="18" fill="url(#icyBg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#crystalGlow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="277" rx="17" fill="none" stroke="#9ec3b5" stroke-opacity="0.65" stroke-width="1.5"/>
+
+  <!-- Subtle banking ledger & workflow motif on right -->
+  <g opacity="0.26" stroke="#2d5a50" fill="none" stroke-width="1.2">
+    <rect x="850" y="48" width="290" height="184" rx="12"/>
+    <line x1="850" y1="88" x2="1140" y2="88"/>
+    <line x1="850" y1="132" x2="1140" y2="132"/>
+    <line x1="850" y1="176" x2="1140" y2="176"/>
+    <line x1="948" y1="48" x2="948" y2="232"/>
+    <line x1="1044" y1="48" x2="1044" y2="232"/>
+    <circle cx="898" cy="110" r="6" fill="#3a6b60" stroke="none"/>
+    <circle cx="996" cy="154" r="6" fill="#3a6b60" stroke="none"/>
+    <circle cx="1092" cy="110" r="6" fill="#1b3b34" stroke="none"/>
+    <path d="M 898 110 L 996 154 L 1092 110" stroke="#1b3b34" stroke-width="2"/>
   </g>
+
+  <text x="64" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="600" letter-spacing="3.2" fill="#3a6b60">BUSINESS SYSTEMS ANALYST  |  MBA BUSINESS ANALYTICS</text>
+  <text x="64" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="600" fill="#152e28">Lesley Cherian</text>
+  <rect x="64" y="170" width="210" height="3.5" rx="2" fill="url(#accentRule)"/>
+  <text x="64" y="208" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" fill="#2c4a43">Banking Payment Rails, KYC Onboarding, REST/SOAP Contracts &amp; SQL Invariants</text>
+  <text x="64" y="238" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#466960">JPMorgan Chase (USA)  |  Emirates NBD (UAE)  |  HDFC Bank (India)</text>
 </svg>
