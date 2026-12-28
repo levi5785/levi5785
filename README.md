@@ -4,8 +4,7 @@
 
 <p align="center">
   <a href="https://levi5785.github.io/"><img src="https://img.shields.io/badge/Portfolio-Editorial%20Hub-1b3b34?style=for-the-badge" alt="Portfolio Hub"></a>
-  
-  <a href="mailto:lesleycherianoffice@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-5a8b7e?style=for-the-badge" alt="Email"></a>
+  <a href="mailto:lesleycherian@mycvcareer.com"><img src="https://img.shields.io/badge/Email-Contact-5a8b7e?style=for-the-badge" alt="Email"></a>
 </p>
 
 > I am a **Business Systems Analyst** with **7+ years of experience** across retail banking, high-value payment rails, KYC onboarding, and enterprise data validation at **JPMorgan Chase (USA)**, **Emirates NBD (UAE)**, and **HDFC Bank (India)**, complemented by an **MBA in Business Analytics** at the University of Massachusetts Dartmouth (Expected May 2026). My work sits where business rules meet production systems: turning complex financial regulations, payment cutoffs, and multi-system API contracts into verifiable SQL invariants, BPMN 2.0 workflows, and reproducible UAT acceptance suites.
