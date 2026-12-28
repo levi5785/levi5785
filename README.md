@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://levi5785.github.io/"><img src="https://img.shields.io/badge/Portfolio-Editorial%20Hub-1b3b34?style=for-the-badge" alt="Portfolio Hub"></a>
-  <a href="https://levi5785.github.io/coverage-map.html"><img src="https://img.shields.io/badge/Resume-Evidence%20Map-3d6d62?style=for-the-badge" alt="Coverage Map"></a>
+  
   <a href="mailto:lesleycherianoffice@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-5a8b7e?style=for-the-badge" alt="Email"></a>
 </p>
 
