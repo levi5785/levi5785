@@ -60,4 +60,4 @@ Core Payments & Loans      KYC, APIs & BI Ops          Enterprise Agile, SQL & A
 
 - **Portfolio Hub:** [levi5785.github.io](https://levi5785.github.io/)
 - **Email:** [lesleycherianoffice@gmail.com](mailto:lesleycherian@mycvcareer.com)
-- **LinkedIn:** `[Add your LinkedIn URL here]`
+
